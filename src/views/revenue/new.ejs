@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<%- include('../partials/head.ejs') %>
+<body class="hold-transition sidebar-mini">
+<div class="wrapper">
+<%- include('../partials/navbar.ejs') %>
+<%- include('../partials/aside.ejs') %>
+
+
+  <div class="content-wrapper">
+        <section class="content-header">
+        <div class="container-fluid">
+         
+      </div>
+    </section>
+
+    
+    <section class="content">
+    
+    <div class="container-fluid">
+      <div class="card">
+        <div class="card-footer clearfix">
+          <a href="/dashboard/revenue" class="btn btn-primary btn-sm float-right"><i class="fas fa-arrow-left"></i> Voltar</a>
+        </div>
+
+
+        <div class="col-md-12">
+          <div class="card card-primary">
+            <div class="card-header">
+              <h3 class="card-title">Preencha os dados abaixo</h3>
+            </div>
+            <form action="/dashboard/revenue" method="post">
+
+              <div class="card-body">
+                <div class="row">
+
+                  <div class="col-md-12">
+                    <div class="form-group">
+                      <label>Nome</label>
+                      <input type="text" class="form-control" placeholder="Nome" name="nome">
+                    </div>
+                  </div>
+
+                  <div class="col-md-12">
+                    <div class="form-group">
+                       <div class="custom-control custom-checkbox">
+                        <input type="checkbox" class="custom-control-input" id="fixa" name="natureza" value="1">
+                        <label class="custom-control-label" for="fixa">Receita Fixa</label>
+                      </div>
+                    </div>
+                  </div>
+                </div>                
+              </div>
+
+              <div class="card-footer">
+                <button type="submit" class="btn btn-primary">Salvar</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+</section>
+  </div>
+<%- include('../partials/footer.ejs') %>
+  <aside class="control-sidebar control-sidebar-dark">
+  </aside>
+</div>
+<%- include('../partials/script.ejs') %>
+</body>
+</html>

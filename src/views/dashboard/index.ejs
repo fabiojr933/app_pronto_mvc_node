@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<%- include('../partials/head.ejs') %>
+<body class="hold-transition sidebar-mini">
+<div class="wrapper">
+<%- include('../partials/navbar.ejs') %>
+<%- include('../partials/aside.ejs') %>
+
+
+  <div class="content-wrapper">
+        <section class="content-header">
+        <div class="container-fluid">
+          <div class="row mb-2">
+            <div class="col-sm-6">
+              <h3 class="card-title"></h3>
+            </div>
+            <div class="col-sm-6">
+              <form ction="<?php echo URL_BASE ?>dashboard" method="post" class="form-inline justify-content-md-end">
+                <label class="mr-2 mb-2 mb-sm-0"><strong>Pesquisa por data:</strong></label>
+                <input type="date" value="" name="inicio" class="form-control form-control-sm mr-2 mb-2 mb-sm-0" required>
+                <input type="date" value="" name="fim" class="form-control form-control-sm mr-2 mb-2 mb-sm-0" required>
+                <button type="submit" class="btn btn-primary btn-sm mb-2 mb-sm-0">Carregar</button>
+              </form>
+            </div>
+          </div>
+      </div>
+    </section>
+
+    
+    <section class="content">
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Title</h3>
+
+          <div class="card-tools">
+            <button type="button" class="btn btn-tool" data-card-widget="collapse" title="Collapse">
+              <i class="fas fa-minus"></i>
+            </button>
+            <button type="button" class="btn btn-tool" data-card-widget="remove" title="Remove">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+        </div>
+        <div class="card-body">
+          Start creating your amazing application!
+        </div>
+        <div class="card-footer">
+          Footer
+        </div>
+      </div>
+    </section>
+  </div>
+<%- include('../partials/footer.ejs') %>
+  <aside class="control-sidebar control-sidebar-dark">
+  </aside>
+</div>
+<%- include('../partials/script.ejs') %>
+</body>
+</html>
